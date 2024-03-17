@@ -9,4 +9,27 @@
 4.Text-to-Speech engine to generate .wav/.mp3
 <br>
 5.Play .wav/mp3 to Speaker
-* .
+* 利用RL-DQN 強化學習自動駕駛 <br>
+DQN Image<br>
+
+Project Milestones1.Choose Development Board<br>
+
+2.List Key Features<br>
+
+3.Draw Functional Block Diagrams<br>
+
+4.EVB & Tool exercise<br>
+
+5.Key Features proof-of-concept
+<br>
+6.Main Hardware Design<br>
+
+7.Key Software Design<br>
+
+8.Functional Verification<br>
+
+9.System Integration & Testing<br>
+
+10.Project Report & Summary<br>
+
+[https://docs.google.com/spreadsheets/u/0/d/1HFbvJDhlCgo4gHQy4KGAY2KkmtDnFJa81ruY6LhAFb8/htmlview#[](url)]<br>
