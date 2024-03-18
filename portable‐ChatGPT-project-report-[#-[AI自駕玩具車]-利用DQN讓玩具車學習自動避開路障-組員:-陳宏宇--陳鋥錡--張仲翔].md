@@ -37,6 +37,4 @@ Project Milestones1.Choose Development Board<br>
 
 10.Project Report & Summary<br>
 
-[https://docs.google.com/spreadsheets/u/0/d/1HFbvJDhlCgo4gHQy4KGAY2KkmtDnFJa81ruY6LhAFb8/htmlview#[](url)]<br>
-
 [Portable ChatGPT project schedule.pdf](https://github.com/Kentchen808/portable-ChatGPT/files/14630429/Portable.ChatGPT.project.schedule.pdf)
