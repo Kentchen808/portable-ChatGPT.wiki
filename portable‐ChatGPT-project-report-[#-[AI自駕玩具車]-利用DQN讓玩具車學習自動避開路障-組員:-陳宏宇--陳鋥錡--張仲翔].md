@@ -11,7 +11,7 @@
 4.Text-to-Speech engine to generate .wav/.mp3
 <br>
 5.Play .wav/mp3 to Speaker
-* 利用RL-DQN 強化學習自動駕駛 <br>
+* 利用RL-DQN 強化學習自動駕駛 
 ![圖一](https://github.com/Kentchen808/portable-ChatGPT/assets/163724037/a497192a-d752-45b1-aee3-28572173e246)
 
 DQN Image<br>
