@@ -1,3 +1,5 @@
+
+![1710730571108](https://github.com/Kentchen808/portable-ChatGPT/assets/163724037/eac602c4-822a-441e-b018-8a3eeebc0ab9)
 * 1. Product Definition (Portable EdgeAI Device)
 <br>
 1.Audio/Speech Recongition
