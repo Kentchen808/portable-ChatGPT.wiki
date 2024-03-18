@@ -11,13 +11,14 @@
 4.Text-to-Speech engine to generate .wav/.mp3
 <br>
 5.Play .wav/mp3 to Speaker<br>
-* 2.利用RL-DQN 強化學習自動駕駛 <br>
+ * 2.利用RL-DQN 強化學習自動駕駛 <br>
 
 DQN Image<br>
 
-![Screenshot_20240317_174620_Samsung Internet](https://github.com/Kentchen808/portable-ChatGPT/assets/163724037/a73c9984-7f16-4b20-bb9d-d015a4224a51)
+![Screenshot_20240317_174620_Samsung Internet](https://github.com/Kentchen808/portable-ChatGPT/assets/163724037/a73c9984-7f16-4b20-bb9d-d015a4224a51)<br>
 
-Project Milestones1.Choose Development Board<br>
+Project Milestones<br>
+1.Choose Development Board<br>
 
 2.List Key Features<br>
 
