@@ -1,6 +1,6 @@
 
 ![1710730571108](https://github.com/Kentchen808/portable-ChatGPT/assets/163724037/eac602c4-822a-441e-b018-8a3eeebc0ab9)<br>
-# 1. Product Definition (Portable EdgeAI Device)
+1.  Product Definition (Portable EdgeAI Device)
 <br>
 1.Audio/Speech Recongition
 <br>
@@ -10,8 +10,8 @@
 <br>
 4.Text-to-Speech engine to generate .wav/.mp3
 <br>
-5.Play .wav/mp3 to Speaker<br>
-**2. 利用RL-DQN 強化學習自動駕駛 ** <br>
+5.Play .wav/mp3 to Speaker<br><br>
+ 利用RL-DQN 強化學習自動駕駛 <br>
 
 DQN Image<br>
 
