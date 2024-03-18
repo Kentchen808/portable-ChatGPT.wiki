@@ -10,8 +10,8 @@
 <br>
 4.Text-to-Speech engine to generate .wav/.mp3
 <br>
-5.Play .wav/mp3 to Speaker
-* 利用RL-DQN 強化學習自動駕駛 <br>
+5.Play .wav/mp3 to Speaker<br>
+* 2.利用RL-DQN 強化學習自動駕駛 <br>
 
 DQN Image<br>
 
