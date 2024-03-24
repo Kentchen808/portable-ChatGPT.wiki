@@ -1,0 +1,6 @@
+
+![Screenshot_20240324_230436_Microsoft 365 (Office)](https://github.com/Kentchen808/portable-ChatGPT/assets/163724037/452920f3-c3ad-4939-8632-abc3293fd4a0)
+
+
+RTL8735B: 32-bit Arm v8M, up to 500MHz, 768KB ROM, 512KB RAM, 16MB Flash (MCM embedded DDR2/DDR3L up to 128MB) 802.11 a/b/g/n WiFi 2.4GHz/5GHz, BLE 5.1, NN Engine 0.4 TOPS, Crypto Engine, Audo Codec, …
+
